@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlockchainSEaaS.API", "BlockchainSEaaS.API\BlockchainSEaaS.API.csproj", "{02A2E4DA-C3AE-41BA-AE69-E5D2F53276A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlockchainSEaaS.Application", "BlockchainSEaaS.Application\BlockchainSEaaS.Application.csproj", "{1D06F31E-EF2B-4B7F-AE34-97E4FDB3ACBF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlockchainSEaaS.Domain", "BlockchainSEaaS.Domain\BlockchainSEaaS.Domain.csproj", "{A3D09CD1-0C0B-4BD0-9059-32BDFEB189C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlockchainSEaaS.Infrastructure", "BlockchainSEaaS.Infrastructure\BlockchainSEaaS.Infrastructure.csproj", "{39B6BB0A-6DA3-4872-9E51-A65929495C99}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{02A2E4DA-C3AE-41BA-AE69-E5D2F53276A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02A2E4DA-C3AE-41BA-AE69-E5D2F53276A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02A2E4DA-C3AE-41BA-AE69-E5D2F53276A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02A2E4DA-C3AE-41BA-AE69-E5D2F53276A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D06F31E-EF2B-4B7F-AE34-97E4FDB3ACBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D06F31E-EF2B-4B7F-AE34-97E4FDB3ACBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D06F31E-EF2B-4B7F-AE34-97E4FDB3ACBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D06F31E-EF2B-4B7F-AE34-97E4FDB3ACBF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3D09CD1-0C0B-4BD0-9059-32BDFEB189C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3D09CD1-0C0B-4BD0-9059-32BDFEB189C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3D09CD1-0C0B-4BD0-9059-32BDFEB189C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3D09CD1-0C0B-4BD0-9059-32BDFEB189C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39B6BB0A-6DA3-4872-9E51-A65929495C99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39B6BB0A-6DA3-4872-9E51-A65929495C99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39B6BB0A-6DA3-4872-9E51-A65929495C99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39B6BB0A-6DA3-4872-9E51-A65929495C99}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F73377C7-50B8-4EC9-8DE1-243241A88A6C}
+	EndGlobalSection
+EndGlobal
